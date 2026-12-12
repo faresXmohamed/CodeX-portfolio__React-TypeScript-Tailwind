@@ -41,7 +41,7 @@ const Project = () => {
               </div>
               <div className="p-[15px] flex flex-col flex-1 gap-[var(--spacing-lg)]">
                 <h2 className="text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)] font-bold [font-size:14px] sm:[font-size:18px]">E-Commerce Platform</h2>
-                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px]">A responsive e-commerce website built with HTML, CSS, and JavaScript,featuring product browsing, shopping cart, and checkout functionality.</p>
+                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px] sm:h-[72px]">A responsive e-commerce website built with HTML, CSS, and JavaScript,featuring product browsing, shopping cart, and checkout functionality.</p>
                 <div className="flex gap-[4px]">
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">HTML5</span>
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">CSS3</span>
@@ -60,7 +60,7 @@ const Project = () => {
               </div>
               <div className="p-[15px] flex flex-col flex-1 gap-[var(--spacing-lg)]">
                 <h2 className="text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)] font-bold [font-size:14px] sm:[font-size:18px]">Image Editor</h2>
-                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px]">A browser-based image editor built with HTML, CSS, and Vanilla JavaScript,providing real-time image adjustments and visual filters.</p>
+                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px] sm:h-[72px]">A browser-based image editor built with HTML, CSS, and Vanilla JavaScript,providing real-time image adjustments and visual filters.</p>
                 <div className="flex gap-[4px]">
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">HTML5</span>
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">CSS3</span>
@@ -79,7 +79,7 @@ const Project = () => {
               </div>
               <div className="p-[15px] flex flex-col flex-1 gap-[var(--spacing-lg)]">
                 <h2 className="text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)] font-bold [font-size:14px] sm:[font-size:18px]">Weather App</h2>
-                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px]">A responsive React weather application for searching cities and viewing real-time weather conditions with light and dark themes.</p>
+                <p className="text-[var(--light-muted-text)] dark:text-[var(--dark-muted-text)] [font-size:10px] sm:[font-size:12px] sm:h-[72px]">A responsive React weather application for searching cities and viewing real-time weather conditions with light and dark themes.</p>
                 <div className="flex gap-[4px]">
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">React</span>
                   <span className="p-[5px] text-[10px] rounded-[var(--radius-pill)] bg-[var(--light-alt-surface)] dark:bg-[var(--dark-alt-surface)] text-[var(--light-secondary-text)] dark:text-[var(--dark-secondary-text)]">Redux Toolkit</span>
